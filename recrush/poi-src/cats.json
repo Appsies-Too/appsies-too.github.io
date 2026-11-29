@@ -58,7 +58,9 @@
   "food": false,
   "q": [
    "nwr[\"leisure\"=\"ice_rink\"]",
-   "nwr[\"sport\"~\"ice_skating\"]"
+   "nwr[\"sport\"=\"ice_skating\"]",
+   "nwr[\"leisure\"=\"pitch\"][\"sport\"~\"ice_skating\"]",
+   "nwr[\"leisure\"=\"sports_centre\"][\"sport\"~\"ice_skating\"]"
   ]
  },
  {
@@ -151,7 +153,7 @@
   "q": [
    "nwr[\"amenity\"=\"boat_rental\"]",
    "nwr[\"shop\"=\"boat\"][\"rental\"=\"yes\"]",
-   "nwr[\"rental\"~\"canoe|kayak\"]"
+   "nwr[\"shop\"=\"rental\"][\"rental\"~\"canoe|kayak\"]"
   ]
  },
  {
