@@ -1,0 +1,39 @@
+name: ReCrush – baza miejsc (co tydzień)
+on:
+  schedule:
+    - cron: '17 3 * * 1'       # poniedziałek, 3:17 UTC
+  workflow_dispatch:
+  push:
+    paths: ['recrush/poi-src/**']
+permissions:
+  contents: write
+concurrency:
+  group: recrush-poi
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Narzędzia
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+          python3 -m pip install --user --break-system-packages -q osmium || python3 -m pip install --user -q osmium
+      - name: Baza miejsc z OpenStreetMap (Polska)
+        run: |
+          set -eo pipefail
+          curl -sSfL --retry 3 -o /tmp/pl.osm.pbf https://download.geofabrik.de/europe/poland-latest.osm.pbf
+          osmium tags-filter /tmp/pl.osm.pbf $(python3 recrush/poi-src/build-poi.py --expr recrush/poi-src/cats.json) -O -o /tmp/poi.osm.pbf
+          mkdir -p /tmp/poi && python3 recrush/poi-src/build-poi.py /tmp/poi.osm.pbf recrush/poi-src/cats.json /tmp/poi
+          n=$(ls /tmp/poi/*.json | wc -l); echo "plików: $n"
+          test "$n" -gt 100   # bezpiecznik: nie publikujemy pustej ani uciętej bazy
+          rm -rf recrush/poi && mv /tmp/poi recrush/poi
+      - name: Publikacja
+        run: |
+          git config user.name "ReCrush bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A recrush/poi
+          if git diff --cached --quiet; then echo "Bez zmian"; exit 0; fi
+          git commit -qm "ReCrush: baza miejsc $(date +%F)"
+          git push

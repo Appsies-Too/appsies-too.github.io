@@ -1,0 +1,296 @@
+[
+ {
+  "id": "muzeum",
+  "food": false,
+  "q": [
+   "nwr[\"tourism\"=\"museum\"]",
+   "nwr[\"tourism\"=\"gallery\"]"
+  ]
+ },
+ {
+  "id": "kino",
+  "food": false,
+  "q": [
+   "nwr[\"amenity\"=\"cinema\"]"
+  ]
+ },
+ {
+  "id": "teatr",
+  "food": false,
+  "q": [
+   "nwr[\"amenity\"=\"theatre\"]"
+  ]
+ },
+ {
+  "id": "escape",
+  "food": false,
+  "q": [
+   "nwr[\"leisure\"=\"escape_game\"]"
+  ]
+ },
+ {
+  "id": "kregle",
+  "food": false,
+  "q": [
+   "nwr[\"leisure\"=\"bowling_alley\"]",
+   "nwr[\"sport\"=\"10pin\"]",
+   "nwr[\"sport\"=\"billiards\"]"
+  ]
+ },
+ {
+  "id": "wspinaczka",
+  "food": false,
+  "q": [
+   "nwr[\"sport\"=\"climbing\"][\"leisure\"~\"sports_centre|fitness_centre|sports_hall\"]"
+  ]
+ },
+ {
+  "id": "termy",
+  "food": false,
+  "q": [
+   "nwr[\"leisure\"=\"water_park\"]",
+   "nwr[\"amenity\"=\"public_bath\"]",
+   "nwr[\"leisure\"=\"sauna\"]"
+  ]
+ },
+ {
+  "id": "lodowisko",
+  "food": false,
+  "q": [
+   "nwr[\"leisure\"=\"ice_rink\"]",
+   "nwr[\"sport\"~\"ice_skating\"]"
+  ]
+ },
+ {
+  "id": "widok",
+  "food": false,
+  "q": [
+   "nwr[\"tourism\"=\"viewpoint\"]"
+  ]
+ },
+ {
+  "id": "park",
+  "food": false,
+  "q": [
+   "nwr[\"leisure\"=\"park\"][\"name\"]"
+  ]
+ },
+ {
+  "id": "targ",
+  "food": false,
+  "q": [
+   "nwr[\"amenity\"=\"marketplace\"]"
+  ]
+ },
+ {
+  "id": "zoo",
+  "food": false,
+  "q": [
+   "nwr[\"tourism\"=\"zoo\"][\"name\"]",
+   "nwr[\"tourism\"=\"aquarium\"][\"name\"]"
+  ]
+ },
+ {
+  "id": "planetarium",
+  "food": false,
+  "q": [
+   "nwr[\"amenity\"=\"planetarium\"]",
+   "nwr[\"man_made\"=\"observatory\"][\"tourism\"]"
+  ]
+ },
+ {
+  "id": "ogrod",
+  "food": false,
+  "q": [
+   "nwr[\"leisure\"=\"garden\"][\"garden:type\"=\"botanical\"]",
+   "nwr[\"tourism\"=\"attraction\"][\"name\"~\"[Pp]almiarni|[Oo]gród [Bb]otaniczny\"]"
+  ]
+ },
+ {
+  "id": "zamek",
+  "food": false,
+  "q": [
+   "nwr[\"historic\"=\"castle\"][\"name\"]"
+  ]
+ },
+ {
+  "id": "minigolf",
+  "food": false,
+  "q": [
+   "nwr[\"leisure\"=\"miniature_golf\"]",
+   "nwr[\"sport\"=\"miniature_golf\"]"
+  ]
+ },
+ {
+  "id": "trampoliny",
+  "food": false,
+  "q": [
+   "nwr[\"leisure\"=\"trampoline_park\"]",
+   "nwr[\"sport\"=\"trampoline\"][\"name\"]"
+  ]
+ },
+ {
+  "id": "karting",
+  "food": false,
+  "q": [
+   "nwr[\"sport\"=\"karting\"][\"name\"]",
+   "nwr[\"leisure\"=\"track\"][\"sport\"=\"karting\"]"
+  ]
+ },
+ {
+  "id": "linowy",
+  "food": false,
+  "q": [
+   "nwr[\"sport\"=\"climbing_adventure\"]",
+   "nwr[\"leisure\"=\"high_ropes_course\"]"
+  ]
+ },
+ {
+  "id": "kajaki",
+  "food": false,
+  "q": [
+   "nwr[\"amenity\"=\"boat_rental\"]",
+   "nwr[\"shop\"=\"boat\"][\"rental\"=\"yes\"]",
+   "nwr[\"rental\"~\"canoe|kayak\"]"
+  ]
+ },
+ {
+  "id": "basen",
+  "food": false,
+  "q": [
+   "nwr[\"leisure\"=\"sports_centre\"][\"sport\"=\"swimming\"]",
+   "nwr[\"leisure\"=\"swimming_pool\"][\"access\"~\"yes|customers|public\"][\"name\"]"
+  ]
+ },
+ {
+  "id": "muzyka",
+  "food": false,
+  "q": [
+   "nwr[\"amenity\"=\"music_venue\"]",
+   "nwr[\"amenity\"=\"nightclub\"][\"name\"]",
+   "nwr[\"amenity\"=\"bar\"][\"live_music\"=\"yes\"]",
+   "nwr[\"amenity\"=\"pub\"][\"live_music\"=\"yes\"]"
+  ]
+ },
+ {
+  "id": "kultura",
+  "food": false,
+  "q": [
+   "nwr[\"amenity\"=\"arts_centre\"]",
+   "nwr[\"amenity\"=\"community_centre\"][\"community_centre\"=\"cultural_centre\"]"
+  ]
+ },
+ {
+  "id": "rowery",
+  "food": false,
+  "q": [
+   "nwr[\"amenity\"=\"bicycle_rental\"]",
+   "nwr[\"shop\"=\"bicycle\"][\"service:bicycle:rental\"=\"yes\"]"
+  ]
+ },
+ {
+  "id": "ceramika",
+  "food": false,
+  "q": [
+   "nwr[\"craft\"=\"pottery\"][\"name\"]",
+   "nwr[\"shop\"=\"pottery\"][\"name\"]"
+  ]
+ },
+ {
+  "id": "restauracja",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"restaurant\"][\"name\"]"
+  ]
+ },
+ {
+  "id": "wloska",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"restaurant\"][\"cuisine\"~\"italian|pizza\"]"
+  ]
+ },
+ {
+  "id": "sushi",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"restaurant\"][\"cuisine\"~\"sushi|japanese|ramen\"]"
+  ]
+ },
+ {
+  "id": "azja",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"restaurant\"][\"cuisine\"~\"asian|thai|vietnamese|chinese|indian|korean\"]"
+  ]
+ },
+ {
+  "id": "polska",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"restaurant\"][\"cuisine\"~\"polish|regional\"]"
+  ]
+ },
+ {
+  "id": "burgery",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"restaurant\"][\"cuisine\"~\"burger\"]",
+   "nwr[\"amenity\"=\"fast_food\"][\"cuisine\"~\"burger\"]"
+  ]
+ },
+ {
+  "id": "wege",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"restaurant\"][\"cuisine\"~\"vegan|vegetarian\"]",
+   "nwr[\"amenity\"=\"cafe\"][\"cuisine\"~\"vegan|vegetarian\"]",
+   "nwr[\"amenity\"=\"fast_food\"][\"cuisine\"~\"vegan|vegetarian\"]",
+   "nwr[\"amenity\"=\"restaurant\"][\"diet:vegan\"~\"yes|only\"]",
+   "nwr[\"amenity\"=\"cafe\"][\"diet:vegan\"~\"yes|only\"]",
+   "nwr[\"amenity\"=\"restaurant\"][\"diet:vegetarian\"=\"only\"]",
+   "nwr[\"amenity\"=\"cafe\"][\"diet:vegetarian\"=\"only\"]"
+  ]
+ },
+ {
+  "id": "brunch",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"cafe\"][\"cuisine\"~\"breakfast|brunch\"]",
+   "nwr[\"amenity\"=\"restaurant\"][\"cuisine\"~\"breakfast|brunch\"]",
+   "nwr[\"amenity\"=\"cafe\"][\"breakfast\"=\"yes\"]",
+   "nwr[\"amenity\"=\"restaurant\"][\"breakfast\"=\"yes\"]"
+  ]
+ },
+ {
+  "id": "kawiarnia",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"cafe\"][\"name\"]"
+  ]
+ },
+ {
+  "id": "desery",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"ice_cream\"][\"name\"]",
+   "nwr[\"shop\"=\"pastry\"][\"name\"]",
+   "nwr[\"shop\"=\"confectionery\"][\"name\"]",
+   "nwr[\"amenity\"=\"cafe\"][\"cuisine\"~\"ice_cream|cake|dessert|waffle|crepe\"]"
+  ]
+ },
+ {
+  "id": "bar",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"bar\"][\"name\"]"
+  ]
+ },
+ {
+  "id": "pub",
+  "food": true,
+  "q": [
+   "nwr[\"amenity\"=\"pub\"][\"name\"]"
+  ]
+ }
+]
